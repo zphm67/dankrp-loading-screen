@@ -32,7 +32,7 @@ gmodLS.musicFiles = [
  * 1   = full volume
  * @type {Number}
  */
-gmodLS.musicVolume = .1;
+gmodLS.musicVolume = .05;
 
 /**
  * Serverrules - One rule per row
